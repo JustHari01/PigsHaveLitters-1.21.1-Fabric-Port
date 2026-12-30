@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "pigs_have_litters",
+  "version": "1.1.2+1.21.1-unofficial.1",
+  "name": "Pigs Have Litters (UNOFFICIAL)",
+  "description": "Buff Pigs by making them have litters on breed!",
+  "icon": "assets/pigs_have_litters/icon.png",
+  "authors": [
+    "Pepperoni__Jabroni__"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/PigsHaveLitters-1.21.1-Fabric-Port"
+  },
+  "license": "MPL-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "pepjebs.pigs_have_litters.PigsHaveLittersMod"
+    ],
+    "modmenu": [
+      "pepjebs.pigs_have_litters.config.PigsHaveLittersModMenuApiImpl"
+    ]
+  },
+  "mixins": [
+    "pigs_have_litters.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ],
+  "suggests": {
+    "cloth-config": ">=15",
+    "modmenu": ">=11"
+  }
+}

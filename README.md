@@ -8,4 +8,3 @@ Install on the server or in singleplayer with Fabric Loader 0.16.14 or newer, Fa
 
 Port changes include the 1.21.1 build, one roll per litter, guarded configuration parsing and optional integration checks. Build using Gradle 8.14.3 and JDK 21 with `gradle build`.
 
-AI tools assisted with porting, testing and documentation.
